@@ -16,3 +16,15 @@ link:
 [Vai alla documentazione](https://github.com/DamianoTezzon/Prova5/wiki/Installazione)
 
 <https://github.com/DamianoTezzon/Prova5/wiki/Installazione>
+
+
+### Interni
+
+
+Vai alla [[Home]]
+
+
+Vai alla pagina [[Crediti]]
+
+
+
